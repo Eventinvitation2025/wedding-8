@@ -1,0 +1,1 @@
+V6: local preview. Copy your own fonts shekasteh.ttf and nastaliq.ttf into fonts/. Music is the supplied demo; verify rights before public hosting. RSVP endpoint preserved from V5. Curtain overlays and water effects are CSS/SVG simulations. No live RSVP test performed for this version.

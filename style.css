@@ -1,0 +1,106 @@
+
+/* Optional local font: put your own licensed file in fonts/nastaliq.woff2 */
+@font-face{font-family:WeddingNastaliq;src:local('IranNastaliq'),url('fonts/nastaliq.ttf') format('truetype');font-display:swap}
+:root{--ink:#65492f;--gold:#88622f;--cream:#faf3e9;--width:480px;--heading:WeddingNastaliq,Gulzar,'Noto Naskh Arabic',Tahoma,serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#ead8c0;color:var(--ink);font-family:Vazirmatn,Tahoma,sans-serif;text-align:center}body.locked{overflow:hidden}main{width:100%;max-width:var(--width);margin:auto;background:var(--cream);box-shadow:0 0 35px #61482b25}button,input,textarea,select{font:inherit}button{cursor:pointer}[hidden]{display:none!important}.scene{position:relative;width:100%;aspect-ratio:9/16;background-size:100% 100%;background-repeat:no-repeat;background-position:center;overflow:hidden}.hero{background-image:url('images/palace.webp')}.welcome{background-image:url('images/welcome.webp')}.countdown{background-image:url('images/countdown.webp')}.location{background-image:url('images/location.webp')}.rsvp{background-image:url('images/rsvp.webp')}.hero-copy,.welcome-copy,.center-copy{position:absolute;left:13%;right:13%;text-align:center}.hero-copy{top:17%}.welcome-copy{top:22%;left:20%;right:20%}.center-copy{top:50%;transform:translateY(-50%)}h1,h2{font-family:var(--heading);font-weight:400;line-height:1.55;margin:0;color:var(--ink)}h1{font-size:clamp(36px,10vw,56px)}h1 span{display:inline-block;font-size:.55em;color:var(--gold)}h2{font-size:clamp(27px,7vw,39px)}p{margin:.5em 0;line-height:1.9;font-size:clamp(12px,3.7vw,17px)}.next{position:absolute;bottom:2%;left:50%;transform:translateX(-50%);color:var(--ink);text-decoration:none;font-size:32px;background:#fff9;border-radius:50%;width:45px;height:45px}.clock{display:grid;grid-template-columns:repeat(4,1fr);gap:5px;margin:12px 0}.clock div{border:1px solid #b89a6b;border-radius:12px;background:#fff8;padding:8px 2px}.clock b,.clock small{display:block}.gold-button{display:block;border:0;border-radius:9px;background:#805b30;color:white;padding:9px;text-decoration:none;margin:8px auto;width:100%}form{text-align:right;font-size:clamp(11px,3.2vw,15px);line-height:1.5}form>label{display:block;margin:4px 0}input:not([type=radio]),select,textarea{width:100%;border:1px solid #bea17b;border-radius:6px;padding:5px;background:#fffdf9;color:var(--ink)}fieldset{border:0;padding:0;margin:6px 0;display:flex;flex-wrap:wrap;gap:8px}legend{margin-bottom:3px}input[type=radio]{accent-color:#88622f}#form-status{font-size:11px;line-height:1.5}footer{padding:24px}#envelope{position:fixed;inset:0;margin:auto;width:min(100%,var(--width));height:100%;border:0;background:transparent;overflow:hidden;z-index:10;padding:0;isolation:isolate}#envelope .half{position:absolute;top:0;width:50%;height:100%;background-image:url('images/envelope.webp');background-size:200% 100%;background-repeat:no-repeat;transition:transform 1.8s cubic-bezier(.45,.05,.22,1),opacity 1.8s ease}#envelope .left{left:0;background-position:left center}#envelope .right{right:0;background-position:right center}#envelope .tap{position:absolute;bottom:12%;left:0;right:0;font-family:var(--heading);font-size:23px;color:var(--ink);transition:opacity .5s;animation:breathe 2.4s infinite}#envelope.open .left{transform:translateX(-101%);opacity:0}#envelope.open .right{transform:translateX(101%);opacity:0}#envelope.open .tap{opacity:0;animation:none}#envelope.open{pointer-events:none}.reveal{opacity:0;transition:opacity 1.5s ease}.reveal.visible{opacity:1}#music-toggle{position:fixed;bottom:16px;right:max(12px,calc((100vw - var(--width))/2 + 12px));z-index:5;border:1px solid #b99b6f;background:#fff3e4;color:var(--ink);width:44px;height:44px;border-radius:50%;font-size:24px}@keyframes breathe{50%{opacity:.55}}@media(max-width:350px){.rsvp{aspect-ratio:auto;min-height:640px}.rsvp .center-copy{left:12%;right:12%}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+
+@font-face{font-family:WeddingShekasteh;src:local('Dima Shekasteh Free'),url('fonts/shekasteh.ttf') format('truetype');font-display:swap}
+:root{--heading:WeddingShekasteh,WeddingNastaliq,Gulzar,Tahoma,serif;--bodyfont:WeddingNastaliq,Vazirmatn,Tahoma,serif}
+body{font-family:var(--bodyfont)}.ceremony-title{font-family:var(--heading);font-size:clamp(23px,6vw,32px)}h1,h2{line-height:1.75}p{line-height:2.1}input,textarea,select{font-size:16px;min-height:36px}form{line-height:1.6} .rsvp{aspect-ratio:auto;min-height:max(740px,178vw);background-size:100% 100%} @media(min-width:480px){.rsvp{min-height:850px}}.rsvp .center-copy{left:15%;right:15%}.deadline{font-size:13px;margin:0 0 5px}#event-venue{font-weight:bold;font-size:21px}.hero-copy{top:16%}.reveal{opacity:0;translate:0 12px;transition:opacity 1.5s ease,translate 1.5s ease}.reveal.visible{opacity:1;translate:0 0}footer{font-family:var(--bodyfont);font-size:20px;line-height:2} 
+@media(prefers-reduced-motion:reduce){.reveal{translate:none;transition:none}}
+
+/* Mobile finishing */
+.hero h1{font-size:clamp(43px,12vw,65px);line-height:1.55}.hero-copy{top:12%}.welcome-copy{top:23%;left:17%;right:17%}.clock div{border-radius:50%;aspect-ratio:1;display:flex;flex-direction:column;justify-content:center;padding:2px}.clock b{font:600 clamp(17px,5vw,25px) Tahoma,sans-serif}.clock small{font-size:12px}.gold-button{border-radius:24px;min-height:44px}.rsvp .center-copy{position:relative;top:auto;transform:none;left:auto;right:auto;margin:0 auto;width:72%;padding:0}.rsvp{display:flex;align-items:center;justify-content:center;min-height:850px;min-height:max(850px,178vw)}@media(min-width:480px){.rsvp{min-height:880px}}.rsvp form{line-height:1.8}.rsvp input:not([type=radio]),.rsvp textarea{padding:8px;min-height:44px}.rsvp #form-status{font-family:Tahoma,sans-serif}.ending{background-image:url('images/countdown.webp');display:grid;place-items:center}.ending .end-copy{width:70%;padding:10px}.ending h2{margin-bottom:20px}.ending p{font-size:clamp(18px,5vw,25px)}.ending .heart{color:var(--gold);font-size:40px}.hero h1,.hero-date{overflow-wrap:anywhere} #music-toggle[aria-pressed=true]{background:#805b30;color:white}.scene{scroll-margin-top:0} @media(prefers-reduced-motion:reduce){.reveal{opacity:1}}
+
+/* V6: lightweight stage overlays; original palace background retained */
+.stage-curtain{position:absolute;top:0;bottom:0;width:51%;z-index:3;pointer-events:none;background:repeating-linear-gradient(90deg,#a96d59 0%,#dba897 8%,#f8ded0 15%,#eac0ac 22%,#bb826e 30%);box-shadow:inset 0 0 35px #76503a55;transition:transform 2.5s cubic-bezier(.45,.05,.22,1),opacity 2.5s ease;will-change:transform,opacity}
+.stage-left{left:0;border-right:2px solid #d5ad76}.stage-right{right:0;border-left:2px solid #d5ad76;transform:scaleX(-1)}
+.hero.stage-open .stage-left{transform:translateX(-105%);opacity:0}.hero.stage-open .stage-right{transform:translateX(105%) scaleX(-1);opacity:0}
+.hero-copy{z-index:2}.next{z-index:2}.water-fx,.petal-field{position:absolute;inset:0;pointer-events:none;overflow:hidden}.water-fx svg{width:100%;height:100%;display:block}.streams{stroke-dasharray:3 2;animation:waterflow .85s linear infinite;opacity:.8}.ripple{transform-box:fill-box;transform-origin:center;animation:ripple 2.4s ease-out infinite}.r2{animation-delay:-1.2s}@keyframes waterflow{to{stroke-dashoffset:-10}}@keyframes ripple{0%{transform:scale(.5);opacity:.85}100%{transform:scale(2.2);opacity:0}}
+.petal-field{z-index:1}.petal{position:absolute;top:-6%;width:var(--size);height:calc(var(--size)*.7);border-radius:75% 15% 65% 35%;background:radial-gradient(ellipse at 30% 25%,#fff5ee,#e2a99c 75%);box-shadow:0 1px 2px #a76b5722;opacity:0;animation:fall var(--duration) linear infinite;animation-delay:var(--delay)}@keyframes fall{0%{transform:translate(0,-10px) rotate(0deg);opacity:0}10%{opacity:.7}85%{opacity:.65}100%{transform:translate(var(--drift),850px) rotate(370deg);opacity:0}}
+body.locked .petal,body.locked .streams,body.locked .ripple,.hero.offscreen .petal,.hero.offscreen .streams,.hero.offscreen .ripple{animation-play-state:paused}
+@media(prefers-reduced-motion:reduce){.stage-curtain,.petal-field,.water-fx{display:none}.reveal{opacity:1;translate:none}}
+
+
+
+
+/* V8: crack original wax seal without changing envelope artwork */
+#envelope .seal-hit{position:absolute;left:50%;top:50%;translate:-50% -50%;width:92px;height:92px;pointer-events:none;z-index:2;opacity:0;filter:drop-shadow(0 1px 2px #76553a55)}
+#envelope .impact-ring{position:absolute;inset:10px;border-radius:50%;border:2px solid #fff6ef;opacity:0;box-shadow:0 0 0 1px #c28a5040 inset,0 0 10px #f6d9b588}
+#envelope .crack{position:absolute;left:50%;top:50%;height:2px;background:linear-gradient(90deg,#fff8f0,#c48a4f 70%,#fff8f0);border-radius:99px;transform-origin:left center;opacity:0;box-shadow:0 0 5px #fff5ea,0 0 1px #a96f34}
+#envelope .crack-a{width:28px;transform:translate(-4px,-4px) rotate(30deg)}
+#envelope .crack-b{width:22px;transform:translate(-17px,9px) rotate(-36deg)}
+#envelope .crack-c{width:17px;transform:translate(6px,12px) rotate(82deg)}
+#envelope .crack-d{width:14px;transform:translate(10px,-10px) rotate(-70deg)}
+#envelope .seal-dust{position:absolute;left:50%;top:50%;width:14px;height:14px;translate:-50% -50%;border-radius:50%;pointer-events:none;z-index:2;opacity:0;box-shadow:0 0 0 0 #f7e5cc,0 0 0 0 #f3cf9d,0 0 0 0 #efb5b5,0 0 0 0 #f7e5cc,0 0 0 0 #f3cf9d,0 0 0 0 #efb5b5}
+#envelope.breaking .tap{opacity:0;animation:none}
+#envelope.breaking .seal-hit{opacity:1;animation:sealHit .62s ease forwards}
+#envelope.breaking .impact-ring{animation:ringFlash .42s ease-out forwards}
+#envelope.breaking .crack{opacity:1;animation:crackLine .52s ease-out forwards}
+#envelope.breaking .seal-dust{animation:dustBurst .68s ease-out forwards}
+#envelope.open .seal-hit,#envelope.open .seal-dust{opacity:0}
+@keyframes sealHit{0%{transform:scale(.55)}18%{transform:scale(1.08)}45%{transform:scale(.96)}100%{transform:scale(1);opacity:0}}
+@keyframes ringFlash{0%{opacity:0;transform:scale(.55)}20%{opacity:1}100%{opacity:0;transform:scale(1.14)}}
+@keyframes crackLine{0%{opacity:0;scale:.2}35%{opacity:1;scale:1}100%{opacity:0;scale:1.06}}
+@keyframes dustBurst{0%{opacity:0;box-shadow:0 0 0 0 #f7e5cc,0 0 0 0 #f3cf9d,0 0 0 0 #efb5b5,0 0 0 0 #f7e5cc,0 0 0 0 #f3cf9d,0 0 0 0 #efb5b5}20%{opacity:.92}100%{opacity:0;box-shadow:-34px -10px 0 -4px #f7e5cc,31px -16px 0 -4px #f3cf9d,-12px 35px 0 -4px #efb5b5,13px 28px 0 -4px #f7e5cc,-35px 18px 0 -5px #f3cf9d,36px 11px 0 -5px #efb5b5}}
+@media(prefers-reduced-motion:reduce){#envelope .seal-hit,#envelope .seal-dust,#envelope .crack,#envelope .impact-ring{display:none!important}}
+
+/* Softer, decorated curtains */
+.stage-curtain{position:absolute;top:0;bottom:0;width:51%;z-index:3;pointer-events:none;
+background:
+radial-gradient(circle at 22% 14%,#fff7fb88 0 3%,transparent 3.1%),
+radial-gradient(circle at 58% 18%,#fff3d755 0 2.8%,transparent 2.9%),
+radial-gradient(circle at 42% 34%,#fff7fb55 0 2.2%,transparent 2.3%),
+linear-gradient(180deg,#f8ddd9 0%,#f3d0cc 14%,#eed1cf 28%,#e9c4c4 46%,#dcb7b7 64%,#d7b1b4 80%,#cfa4ab 100%),
+repeating-linear-gradient(90deg,transparent 0 10px,#ffffff1e 10px 18px,#dca9b51f 18px 28px,transparent 28px 42px),
+repeating-radial-gradient(circle at 50% 0%,#d8b17228 0 4px,transparent 4px 18px);
+box-shadow:inset 0 0 28px #ffffff55,inset -14px 0 18px #b57e8240, inset 14px 0 18px #f7e1dd55;transition:transform 2.5s cubic-bezier(.45,.05,.22,1),opacity 2.5s ease;will-change:transform,opacity}
+.stage-left{left:0;border-right:1px solid #e6c486}.stage-right{right:0;border-left:1px solid #e6c486;transform:scaleX(-1)}
+
+/* Lighter pink and gold petals */
+.petal{position:absolute;top:-6%;width:var(--size);height:calc(var(--size)*.7);border-radius:75% 15% 65% 35%;
+background:radial-gradient(ellipse at 30% 25%,#fffef7 0%,#ffeef4 34%,#f6cdd9 72%,#f3d38f 100%);
+box-shadow:0 1px 3px #b8927418, inset 0 0 5px #fff7f8aa;opacity:0;animation:fall var(--duration) linear infinite;animation-delay:var(--delay)}
+
+/* V9: single-piece zoom, second touch to open embroidered curtains */
+#envelope{transform-origin:50% 53%;transition:transform 1.23s cubic-bezier(.3,.15,.25,1),opacity 1.23s ease}
+#envelope.zoom-away{transform:scale(2.15);opacity:0;pointer-events:none}
+#envelope .seal-hit,#envelope .seal-dust{top:53%}
+#curtain-trigger{position:absolute;inset:0;z-index:4;width:100%;height:100%;border:0;background:transparent;color:var(--ink);display:flex;align-items:flex-end;justify-content:center;padding:0 12px 12%;touch-action:manipulation;transition:opacity .5s}
+#curtain-trigger span{background:#fff8edee;border:1px solid #c8a575;border-radius:32px;padding:12px 22px;font-family:var(--heading);font-size:clamp(17px,5vw,25px);box-shadow:0 4px 16px #895c4220}
+.hero.stage-open #curtain-trigger{opacity:0;pointer-events:none}
+.stage-curtain{background-image:url('images/curtain-floral.svg'),repeating-linear-gradient(90deg,#d9aaa9 0%,#f8e5df 10%,#fff0e8 18%,#efd3cc 26%,#d9aaa9 36%);background-size:88px 123px,100% 100%;background-repeat:repeat,no-repeat;box-shadow:inset 0 0 30px #a16f6240;transition:transform 2.2s cubic-bezier(.45,.05,.22,1),opacity 2.2s ease}
+.stage-right{transform:none;background-position:44px 60px,center}.hero.stage-open .stage-right{transform:translateX(105%)}
+.petal{height:calc(var(--size)*.82);border-radius:72% 18% 70% 30%;background:radial-gradient(ellipse at 30% 20%,#fff1f2 0%,#efb0c1 45%,#d9849f 100%);box-shadow:0 1px 3px #a45e7033,inset 0 0 3px #fff3e7aa}
+.petal:nth-child(3n){background:radial-gradient(ellipse at 30% 20%,#fff6d8,#e8c174 60%,#c99a47)}
+@keyframes fall{0%{transform:translate(0,-10px) rotate(0deg);opacity:0}10%{opacity:.95}85%{opacity:.92}100%{transform:translate(var(--drift),850px) rotate(370deg);opacity:0}}
+.hero:not(.stage-open) .petal,.hero:not(.stage-open) .streams,.hero:not(.stage-open) .ripple{animation-play-state:paused}
+@media(prefers-reduced-motion:reduce){.hero:not(.stage-open) .stage-curtain{display:block}.hero:not(.stage-open) .hero-copy{opacity:0}}
+
+/* V10: actual supplied watercolor textile, soft sculpted folds */
+.stage-curtain{width:50.5%;background-color:#fae9df;background-image:linear-gradient(90deg,#9b665b25 0%,#fff9f26b 7%,#fff9f215 15%,#96605330 23%,#fff9f270 32%,#fff9f210 41%,#9863572a 49%,#fff9f275 58%,#fff9f215 67%,#9863572b 76%,#fff9f26b 85%,#a2746238 100%),url('images/curtain-watercolor.webp');background-repeat:no-repeat;background-size:100% 100%,100% 100%;background-position:center;box-shadow:inset 0 0 18px #986b5925;overflow:hidden;border-color:#d6b38d;}
+.stage-curtain::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,#b98e6d29,transparent 11%,transparent 86%,#a5755e24);border-bottom:3px double #cda47b;pointer-events:none}
+.stage-right{background-image:linear-gradient(270deg,#9b665b25 0%,#fff9f26b 7%,#fff9f215 15%,#96605330 23%,#fff9f270 32%,#fff9f210 41%,#9863572a 49%,#fff9f275 58%,#fff9f215 67%,#9863572b 76%,#fff9f26b 85%,#a2746238 100%),url('images/curtain-watercolor.webp');background-position:center;}
+.petal,.petal:nth-child(3n){background:radial-gradient(ellipse at 30% 20%,#fff3f4 0%,#f6d5dc 50%,#eac0cc 100%);box-shadow:none;filter:none;border-radius:72% 18% 70% 30%;}
+@keyframes fall{0%{transform:translate(0,-10px) rotate(0deg);opacity:0}12%{opacity:.52}85%{opacity:.46}100%{transform:translate(var(--drift),850px) rotate(370deg);opacity:0}}
+.water-fx{z-index:1}.water-ribbons{opacity:.76}.streams{stroke-dasharray:3 4;animation:waterflow .65s linear infinite;opacity:.85}.ripple{transform-box:fill-box;transform-origin:center;animation:ripple 2.4s ease-out infinite}.r2{animation-delay:-1.2s}
+@media(max-width:480px){.water-ribbons{opacity:.95}.streams{stroke-width:1.55;stroke-dasharray:4 3}.ripple{stroke-width:1.3}}
+@media(prefers-reduced-motion:reduce){.water-fx,.petal-field{display:none}}
+
+/* V11: photo-based water motion, no artificial white paths */
+:root{color-scheme:light only} html,body{color-scheme:light only}
+.hero .water-fx{position:absolute;inset:auto;left:32.222222%;top:68.75%;width:35.555556%;height:13.125%;z-index:1;pointer-events:none;overflow:hidden;mask-image:linear-gradient(to bottom,transparent,#000 5%,#000 95%,transparent);-webkit-mask-image:linear-gradient(to bottom,transparent,#000 5%,#000 95%,transparent)}
+.hero .water-fx img{display:block;width:100%;height:100%;object-fit:fill;mask-image:linear-gradient(to right,transparent,#000 4%,#000 96%,transparent);-webkit-mask-image:linear-gradient(to right,transparent,#000 4%,#000 96%,transparent)}
+.hero:not(.stage-open) .water-fx,.hero.offscreen .water-fx{visibility:hidden}
+@media(prefers-reduced-motion:reduce){.hero .water-fx{display:none}}
+
+/* V12: use actual image elements for artwork, avoiding automatic darkening of CSS backgrounds where supported. */
+:root,html,body{color-scheme:only light;}
+.scene{background-image:none!important;isolation:isolate;}
+.scene-art,.envelope-art{display:block;position:absolute;inset:0;width:100%;height:100%;object-fit:fill;pointer-events:none;user-select:none;filter:none;opacity:1;}
+.scene-art{z-index:-1;}
+.envelope-art{z-index:0;}
+#envelope .tap{z-index:2;}
+.petal,.petal:nth-child(3n){background:transparent!important;box-shadow:none!important;}
+.petal::before{content:'';position:absolute;inset:0;background:none;}
+.petal img{display:block;width:100%;height:100%;object-fit:contain;filter:none;}
