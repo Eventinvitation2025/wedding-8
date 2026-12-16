@@ -1,5 +1,5 @@
 // تنظیمات مراسم: تاریخ میلادی به همراه اختلاف ساعت ایران، نمونه قالب 2027-01-15T18:00:00+03:30
-const settings={dateISO:'2027-01-14T20:00:00+03:30',dateText:'پنجشنبه، ۲۴ دی‌ماه ۱۴۰۵',timeText:'از ساعت ۲۰ تا ۲۲',venue:'تالار پاسارگاد',address:'تهران، بلوار ابوذر، گل، بین گلستان و پرستار (محله‌ی تاکسیرانی)',mapURL:'https://neshan.org/maps/places/2de9974fc64a5a84df154f3fa7bd0418#c35.674-51.486-16z-0p',musicFile:'music/wedding.mp3',rsvpDeadline:'2027-01-11T00:00:00+03:30'};
+const settings={dateISO:'2027-01-14T19:00:00+03:30',dateText:'پنجشنبه، ۲۴ دی‌ماه ۱۴۰۵',timeText:'از ساعت ۱۹ تا ۲۲',venue:'تالار پاسارگاد',address:'تهران، بلوار ابوذر، گل، بین گلستان و پرستار (محله‌ی تاکسیرانی)',mapURL:'https://neshan.org/maps/places/2de9974fc64a5a84df154f3fa7bd0418#c35.674-51.486-16z-0p',musicFile:'music/wedding.mp3',rsvpDeadline:'2027-01-11T00:00:00+03:30'};
 const $=id=>document.getElementById(id);
 const fa=n=>n.toLocaleString('fa-IR');
 $('hero-date').textContent=settings.dateText;
